@@ -6,56 +6,218 @@ page-layout: article
 
 Charlas, conferencias y presentaciones.
 
-<!--
-  Imagen: siempre con ![](...) al inicio del bloque
-  (así Quarto copia el archivo; no uses url() en CSS).
-
-  Miniatura (default): ::: {.charla-card}
-  Fondo:              ::: {.charla-card .charla-card-bg}
--->
-
 :::: {.charlas-grid}
 
 ::: {.charla-card}
-![](assets/SWOW_Tag_High.png){fig-alt="Gráfico del Small World of Words"}
+![](assets/charlas/economia-2026.jpg){fig-alt="Panel sobre formación universitaria en Economía, con Álvaro Cabana"}
 
-### Título de la charla
-
-::: {.charla-meta}
-2024 · Congreso / evento · Montevideo
-:::
-
-Una línea breve sobre de qué se trató.
-
-::: {.charla-links}
-[Slides](#){target="_blank"} · [Video](#){target="_blank"}
-:::
-:::
-
-::: {.charla-card .charla-card-bg}
-![](assets/chenorma.png){fig-alt="Chenorma"}
-
-### Charla con imagen de fondo
+### Formación universitaria en Economía
 
 ::: {.charla-meta}
-2023 · Seminario · Udelar
+2026 · Encuentro del Departamento de Economía · FCEA, Udelar
 :::
 
-El texto va sobre un degradé oscuro para que se lea bien.
+Panel sobre qué debería priorizar la formación universitaria en Economía, y qué conocimientos y metodologías hacen falta para eso.
 
 ::: {.charla-links}
-[PDF](#){target="_blank"}
+[CICADA](https://cicada.uy/cabana-en-encuentro-de-ciencias-economicas/){target="_blank"}
 :::
 :::
 
 ::: {.charla-card}
-### Sin imagen
+![](assets/charlas/flores-2026.jpg){fig-alt="Pantalla con el título de la charla Yo, computadora, tú humano"}
+
+### Yo, computadora, tú humano
 
 ::: {.charla-meta}
-2022 · Workshop
+2026 · Ciclo Inspiran · Casa de la Cultura, Trinidad, Flores
 :::
 
-También se puede dejar la tarjeta solo con texto.
+Qué dicen la inteligencia artificial y las neurociencias sobre cómo funciona la mente y el cerebro.
+
+::: {.charla-links}
+[CICADA](https://cicada.uy/charla-yo-computadora-tu-humano/){target="_blank"}
 :::
+:::
+
+::: {.charla-card}
+![](assets/charlas/cogsci-2026.jpg){fig-alt="Álvaro Cabana presentando en el congreso de la Cognitive Science Society"}
+
+### Cuantificar la ambigüedad léxica
+
+::: {.charla-meta}
+2026 · Cognitive Science Society · Río de Janeiro
+:::
+
+Workshop sobre cómo medir la ambigüedad de las palabras a partir de datos masivos de asociación libre.
+
+::: {.charla-links}
+[CICADA](https://cicada.uy/cabana-en-cognitive/){target="_blank"}
+:::
+:::
+
+::: {.charla-card}
+![](assets/charlas/profuturo-2026.jpg){fig-alt="Afiche del encuentro de ProFuturo con Álvaro Cabana"}
+
+### Inteligencia artificial aplicada a la educación: aventuras de un docente curioso
+
+::: {.charla-meta}
+2026 · ProFuturo, Fundación Telefónica y Gurises Unidos
+:::
+
+Desarrollos recientes de IA generativa, con énfasis en modelos de lenguaje, y la experiencia de un docente que intenta convivir con esas tecnologías.
+
+::: {.charla-links}
+[Anuncio](https://es.linkedin.com/posts/profuturo-uruguay_sumate-al-encuentro-con-alvaro-cabana-doctor-activity-7473404363814846464-VE02){target="_blank"}
+:::
+:::
+
+::: {.charla-card}
+![](assets/charlas/escribelab-2026.jpg){fig-alt="Álvaro Cabana hablando en la apertura de EscribeLab, con la diapositiva Esta charla es obsoleta"}
+
+### Esta charla es obsoleta
+
+::: {.charla-meta}
+2026 · Conferencia inicial de EscribeLab · Ceibal
+:::
+
+Charla para profesores de español sobre una herramienta de IA que acompaña la escritura en educación media, sin escribir por los estudiantes.
+
+::: {.charla-links}
+[CICADA](https://cicada.uy/cicada-en-apertura-de-escribelab/){target="_blank"}
+:::
+:::
+
+::: {.charla-card}
+![](assets/charlas/ia-psico-2025.jpg){.charla-slide fig-alt="Diapositiva de la charla en la Facultad de Psicología"}
+
+### ¿Por qué hablamos de inteligencia artificial?
+
+::: {.charla-meta}
+2025 · La investigación hoy · Facultad de Psicología
+:::
+
+Fundamentos de la IA generativa, cómo funcionan los modelos de lenguaje y el proyecto Small World of Words.
+
+::: {.charla-links}
+[Facultad de Psicología](https://psico.edu.uy/eventos/ciclo-de-encuentros-la-investigacion-hoy-aportes-y-desafios){target="_blank"} · [Video](https://www.youtube.com/watch?v=RvhwAL2lLMU){target="_blank"}
+:::
+:::
+
+::: {.charla-card}
+![](assets/charlas/eliza-2025.png){.charla-slide fig-alt="Portada de la charla ChatGPT y la promesa de Eliza"}
+
+### ChatGPT y la promesa de Eliza
+
+::: {.charla-meta}
+2025 · XXXIV Jornadas Académicas de Psiquiatría · Hospital de Clínicas
+:::
+
+De Eliza a ChatGPT: qué prometen estas máquinas cuando se las usa como interlocutor, y qué no pueden hacer.
+
+:::
+
+::: {.charla-card}
+![](assets/charlas/lanet-2025.jpg){fig-alt="Ilustración de una red de significados"}
+
+### Redes de significado entre palabras
+
+::: {.charla-meta}
+2025 · LANET · Punta del Este
+:::
+
+Presentación oral sobre cómo construir redes de significado a partir de asociaciones entre palabras.
+
+::: {.charla-links}
+[CICADA](https://cicada.uy/integrantes-de-cicada-en-lanet/){target="_blank"}
+:::
+:::
+
+::: {.charla-card}
+![](assets/charlas/feria-sanjose-2024.jpg){.charla-slide fig-alt="Logo de la 17.ª Feria Internacional de Promoción de la Lectura y el Libro de San José"}
+
+### Cosas que piensan humanos y máquinas mirándose mutuamente
+
+::: {.charla-meta}
+2024 · Feria del Libro · Teatro Macció, San José
+:::
+
+Conversación con Pablo Casacuberta, en el ciclo Del presente al infinito.
+
+::: {.charla-links}
+[San José Ahora](https://sanjoseahora.com.uy/2024/09/06/academicos-y-especialistas-participaran-del-ciclo-del-presente-al-infinito-en-la-17%e1%b5%83-feria-del-libro/){target="_blank"}
+:::
+:::
+
+::: {.charla-card}
+![](assets/charlas/cogsci-2024-poster.jpg){.charla-slide fig-alt="Póster sobre embeddings derivados de asociación libre"}
+
+### Embeddings de asociación libre
+
+::: {.charla-meta}
+2024 · Cognitive Science Society · Países Bajos
+:::
+
+Evaluación de word embeddings derivados de asociación libre en tareas de analogías semánticas.
+
+::: {.charla-links}
+[CICADA](https://cicada.uy/presentacion-en-cognitive-science-society/){target="_blank"}
+:::
+:::
+
+::: {.charla-card}
+![](assets/charlas/camelidos-2023.png){.charla-slide fig-alt="Portada de la charla ChatGPT y camélidos andinos"}
+
+### ChatGPT y camélidos andinos
+
+::: {.charla-meta}
+2023 · Congreso Uruguayo de Educación en STEAM · Ceibal
+:::
+
+Charla sobre ChatGPT en educación: qué hace un modelo de lenguaje y qué conviene no pedirle.
+
+::: {.charla-links}
+[CICADA](https://cicada.uy/educacion-steam/){target="_blank"}
+:::
+:::
+
+::: {.charla-card}
+![](assets/charlas/ia-anep-2023.jpg){.charla-slide fig-alt="Afiche del ciclo Inteligencia artificial y educación"}
+
+### ¿De qué hablamos cuando hablamos de IA?
+
+::: {.charla-meta}
+2023 · Inteligencia artificial y educación · ANEP y CICADA
+:::
+
+Con Guillermo Moncecchi: definiciones posibles de inteligencia artificial, su historia reciente y su impacto, pensado para docentes.
+
+::: {.charla-links}
+[CICADA](https://cicada.uy/a/){target="_blank"} · [Video](https://www.youtube.com/watch?v=4ekrh-UeR9A){target="_blank"}
+:::
+:::
+
+::: {.charla-card}
+![](assets/charlas/swow-webinar-2023.jpg){.charla-slide fig-alt="Portada de la charla sobre representaciones del significado"}
+
+### Representaciones del significado
+
+::: {.charla-meta}
+2023 · Webinar Cognición Semántica · Facultad de Ingeniería
+:::
+
+Cómo obtener representaciones vectoriales del significado a partir de normas de asociación libre, en particular las de SWOW rioplatense.
+
+::: {.charla-links}
+[Programa](https://www.fing.edu.uy/es/node/48698){target="_blank"} · [Video](https://drive.google.com/file/d/1H2NIoYHM5aoZ5dNDnm88cX3umn5LtMQQ/view){target="_blank"}
+:::
+:::
+
+::: {.charla-card}
+![](assets/charlas/lenguaje-2021.jpg){.charla-slide fig-alt="Diapositiva del seminario sobre la línea de lenguaje de CICADA"}
+
+### La línea de lenguaje de CICADA
+
+
 
 ::::

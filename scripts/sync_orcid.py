@@ -7,11 +7,15 @@ Uso:
 Escribe:
   data/publications.json   — caché estructurada
   data/publications.qmd    — listado para incluir en publi.qmd
+
+Además fusiona data/publications_extra.json: obras que no están en ORCID,
+revisadas a mano contra Google Scholar.
 """
 
 from __future__ import annotations
 
 import json
+import re
 import sys
 import time
 import urllib.error
@@ -28,6 +32,7 @@ CONFIG_PATH = Path(__file__).with_name("orcid.yml")
 DATA_DIR = ROOT / "data"
 JSON_PATH = DATA_DIR / "publications.json"
 QMD_PATH = DATA_DIR / "publications.qmd"
+EXTRA_PATH = DATA_DIR / "publications_extra.json"
 
 API = "https://pub.orcid.org/v3.0"
 HEADERS = {
@@ -171,6 +176,11 @@ def fetch_publications(orcid_id: str) -> list[dict]:
     if before != len(records):
         print(f"  Deduplicados por título: {before} → {len(records)}")
 
+    extras = load_extras()
+    if extras:
+        print(f"Fusionando {len(extras)} publicaciones fuera de ORCID …")
+        records = merge_extras(records, extras)
+
     records.sort(key=lambda r: (r.get("year") or 0, r.get("month") or 0, r.get("title") or ""), reverse=True)
     return records
 
@@ -189,7 +199,58 @@ TYPE_RANK = {
 
 
 def norm_title(title: str) -> str:
-    return " ".join((title or "").lower().replace("‐", "-").replace("–", "-").split())
+    text = (title or "").lower().replace("‐", "-").replace("–", "-").replace("—", "-")
+    text = re.sub(r"[^a-z0-9áéíóúñü]+", " ", text)
+    return " ".join(text.split())
+
+
+def title_similarity(a: str, b: str) -> float:
+    sa, sb = set(norm_title(a).split()), set(norm_title(b).split())
+    if not sa or not sb:
+        return 0.0
+    return len(sa & sb) / len(sa | sb)
+
+
+def load_extras() -> list[dict]:
+    if not EXTRA_PATH.exists():
+        return []
+    payload = json.loads(EXTRA_PATH.read_text(encoding="utf-8"))
+    extras = payload.get("publications") if isinstance(payload, dict) else payload
+    cleaned: list[dict] = []
+    for rec in extras or []:
+        item = dict(rec)
+        item["source"] = item.get("source") or "manual"
+        wtype = item.get("type") or "other"
+        item["type"] = wtype
+        item.setdefault("type_label", TYPE_LABELS.get(wtype, wtype.replace("-", " ").title()))
+        cleaned.append(item)
+    return cleaned
+
+
+def merge_extras(records: list[dict], extras: list[dict]) -> list[dict]:
+    """Agrega lo que ORCID no tiene. Si el extra es la versión publicada de un preprint, lo reemplaza."""
+    for extra in extras:
+        best_i = None
+        best_score = 0.0
+        for i, rec in enumerate(records):
+            score = title_similarity(extra.get("title") or "", rec.get("title") or "")
+            if score > best_score:
+                best_score = score
+                best_i = i
+        title = extra.get("title") or ""
+        if best_i is not None and best_score >= 0.55:
+            current = records[best_i]
+            extra_rank = TYPE_RANK.get(extra.get("type") or "other", 9)
+            current_rank = TYPE_RANK.get(current.get("type") or "other", 9)
+            if extra_rank < current_rank:
+                records[best_i] = extra
+                print(f"  reemplaza versión previa: {title[:70]}")
+            else:
+                print(f"  ya está en ORCID: {title[:70]}")
+            continue
+        records.append(extra)
+        print(f"  + {extra.get('year') or '????'} — {title[:70]}")
+    return records
 
 
 def dedupe_records(records: list[dict]) -> list[dict]:
@@ -254,7 +315,9 @@ def render_qmd(records: list[dict], orcid_id: str) -> str:
     lines = [
         "<!-- Generado por scripts/sync_orcid.py — no editar a mano -->",
         "",
-        f"Fuente: [ORCID {orcid_id}](https://orcid.org/{orcid_id}).",
+        f"Fuente: [ORCID {orcid_id}](https://orcid.org/{orcid_id}). "
+        "Algunas publicaciones que no están en ORCID se agregan a partir de "
+        "[Google Scholar](https://scholar.google.com/citations?user=pYL8AngAAAAJ).",
         "",
     ]
 

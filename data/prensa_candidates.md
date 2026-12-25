@@ -1,6 +1,6 @@
 # Candidatos de prensa
 
-_Actualizado: 2026-09-22T02:18:42Z · total 30 (pendientes 0, sí 20, no 10)_
+_Actualizado: 2026-12-24T20:45:32Z · total 51 (pendientes 5, sí 22, no 24)_
 
 Editá `vote` en `data/prensa_candidates.json` (`yes` / `no` / `null`),
 o corré `python scripts/search_prensa.py vote`.
@@ -8,7 +8,55 @@ Orden: **fecha descendente** (sin fecha al final).
 
 ## Pendientes
 
-_Ninguno._
+### [?] 2021-07-10 · radiorbc.com
+
+**Entrevista al Dr. en Ciencias Biológicas Álvaro Cabana ...**
+
+- id: `e0da9f6886d8`
+- url: https://radiorbc.com/entrevista-al-dr-en-ciencias-biologicas-alvaro-cabana-integrante-del-gach-y-exalumno-del-liceo-de-pan-de-azucar/
+- extracto: Jul 10, 2021 · ¿Qué podemos esperar de la pandemia, cuál cree que será el comportamiento del virus y su incidencia en Uruguay?
+- score: 8 (nombre, nombre-en-título, kw:entrevista)
+- vote: `None`
+
+### [?] 2019-07-01 · la diaria
+
+**Cómo se conectan las palabras en la mente de los... | la diaria | Uruguay**
+
+- id: `4e0a09e0cc2d`
+- url: https://ladiaria.com.uy/ciencia/articulo/2019/7/como-se-conectan-las-palabras-en-la-mente-de-los-rioplatenses/
+- extracto: Apodado Lexicón, el proyecto es comandado por Camila Zugarramurdi y Álvaro Cabana, del Centro de Investigación Básica en Psicología (CIBPsi) de la Facultad de Psicología de la Universidad de la República (Udelar).
+- score: 13 (nombre, kw:psicologia, kw:cibpsi, kw:udelar, kw:lexicon, kw:lexicon, kw:investigacion, kw:facultad, uy)
+- vote: `None`
+
+### [?] 2017-10-01 · la diaria
+
+**Proyecto convierte a Uruguay en un “pionero...” | la diaria | Uruguay**
+
+- id: `776bfab84543`
+- url: https://ladiaria.com.uy/articulo/2017/10/proyecto-convierte-a-uruguay-en-un-pionero-a-nivel-mundial-en-la-aplicacion-de-analiticas-del-aprendizaje/
+- extracto: Álvaro Cabana en Facultad de Psicología. · Foto: Gianni Schiaffarino.
+- score: 8 (nombre, kw:psicologia, kw:facultad, uy)
+- vote: `None`
+
+### [?] s/f · Facultad de Psicología
+
+**"Álvaro Cabana en "Un Poadcast sobre Ciencia"" | Facultad de ...**
+
+- id: `8c59a509e204`
+- url: https://psico.edu.uy/presencias-en-medios/alvaro-cabana-en-un-poadcast-sobre-ciencia
+- extracto: "Me senté a conversar con Álvaro Cabana, Doctor en Ciencias Biológicas de la Facultad de Ciencias/PEDECIBA, trabaja en Facultad de Psicología, en el Centro de Investigación Básica en Psicología (CIBPsi) y en el Instituto de Fundamentos y Métodos.
+- score: 12 (nombre, nombre-en-título, kw:psicologia, kw:cibpsi, kw:investigacion, kw:facultad, uy)
+- vote: `None`
+
+### [?] s/f · canal10.com.uy
+
+**Lexicon: diccionario mental rioplatense**
+
+- id: `40bf3730fd35`
+- url: https://www.canal10.com.uy/lexicon-diccionario-mental-rioplatense-n729880
+- extracto: Recibimos al investigador de la Facultad de Psicología, Álvaro Cabana, para conocer en profundidad el proyecto Lexicon mediante el que elabora el " diccionario mental rioplatense ".
+- score: 11 (nombre, kw:psicologia, kw:lexicon, kw:lexicon, kw:investigador, kw:facultad, uy)
+- vote: `None`
 
 ## Aceptados (vote: yes)
 
@@ -20,6 +68,26 @@ _Ninguno._
 - url: https://ladiaria.com.uy/futuro/articulo/2026/7/docentes-alertan-que-la-inteligencia-artificial-obliga-a-la-universidad-a-repensar-como-ensenar-y-evaluar/
 - extracto: Jul 14, 2026 · La inteligencia artificial (IA) ya entró a las aulas universitarias y está obligando a replantear prácticas que parecían consolidadas. Para los docentes de la Universidad de la República Aiala Rosá, del Instituto de Computación de la Facultad de Ingeniería, y Álvar
 - score: 7 (nombre, kw:facultad, uy)
+- vote: `yes`
+
+### [x] 2026-07-10 · Intendencia de Montevideo
+
+**Estado + IA: segundo encuentro del ciclo de innovación impulsado por la IM**
+
+- id: `81bd3eca148d`
+- url: https://montevideo.gub.uy/noticias/estado-ia-segundo-encuentro-del-ciclo-de-innovacion-impulsado-por-la-im
+- extracto: Participaron las/os docentes de la Universidad de la República Aiala Rosá y Álvaro Cabana, del Instituto de Fundamentos y Métodos de la Facultad de Psicología.
+- score: 99 (manual)
+- vote: `yes`
+
+### [x] 2026-06-26 · El País
+
+**El impacto de la IA en la educación: desde nuevas herramientas para docentes a desafíos a la hora de evaluar**
+
+- id: `c1d14e3b69e8`
+- url: https://www.elpais.com.uy/narrativas-visuales/el-impacto-de-la-ia-en-la-educacion-desde-nuevas-herramientas-para-docentes-a-desafios-a-la-hora-de-evaluar
+- extracto: En el séptimo episodio de IA sin drama conversamos con Álvaro Cabana, doctor en ciencias biológicas e investigador del CIBPsi, y Claudia Brovetto, gerenta de Educación de Ceibal.
+- score: 99 (manual)
 - vote: `yes`
 
 ### [x] 2023-08-04 · C-Level
@@ -276,6 +344,16 @@ _Ninguno._
 
 ### [ ] s/f · Facultad de Psicología
 
+**Investigadores en los medios | CIBPsi**
+
+- id: `1f3ae4b8e882`
+- url: https://cibpsi.psico.edu.uy/cibpsi.psico.edu.uy/es/novedades/investigadores-en-los-medios-0/index.html
+- extracto: Investigadores en los medios Alvaro Cabana, investigador de la línea lenguaje, es el responsable del proyecto Lexicon y trabaja en la elaboración del “diccionario mental rioplatense”. Lexicon es parte de un estudio internacional para la recopilación de datos de asociación libre d
+- score: 13 (nombre, kw:psicologia, kw:cibpsi, kw:lexicon, kw:lexicon, kw:lenguaje, kw:investigador, kw:facultad, uy)
+- vote: `no`
+
+### [ ] s/f · Facultad de Psicología
+
 **Alvaro Cabana**
 
 - id: `1f343aec0c0f`
@@ -294,6 +372,76 @@ _Ninguno._
 - score: 12 (nombre, nombre-en-título, kw:psicologia, kw:cibpsi, kw:ciencia de datos, kw:facultad, uy)
 - vote: `no`
 
+### [ ] s/f · exportcvuy.anii.org.uy
+
+**CVUy**
+
+- id: `ee4aedadda41`
+- url: https://exportcvuy.anii.org.uy/cv/?16c308be85e6233118ec90f57bc3745a04746397c47ec39e3ab62681c29a932ac81554402eb51778bfa2a1d087426848472b03d8944816cdea9a5715f0f6422f
+- extracto: En el centro de Investigación Básica en Psicología (CIBPSI) participo de la línea Cerebro y Lenguaje que antes estaba bajo mi dirección y hoy en día dirige el Dr. Álvaro Cabana. Este grupo tiene tres pilares.
+- score: 11 (nombre, kw:psicologia, kw:cibpsi, kw:cerebro, kw:lenguaje, kw:investigacion, uy)
+- vote: `no`
+
+### [ ] s/f · guiad-covid.github.io
+
+**Álvaro Cabana | GUIAD-COVID-19**
+
+- id: `38b119a22d25`
+- url: https://guiad-covid.github.io/authors/acabana/
+- extracto: Álvaro Cabana. Investigador. Facultad de Psicología - Universidad de la República.
+- score: 10 (nombre, nombre-en-título, kw:psicologia, kw:investigador, kw:facultad)
+- vote: `no`
+
+### [ ] s/f · cicada.uy
+
+**Integrantes**
+
+- id: `ac86e08c626c`
+- url: https://cicada.uy/integrantes/
+- extracto: Álvaro Cabana Gr.4.CIBPsi.FPsico. Matías Arim Gr.5.Ecología.CURE. Marcelo Fiori Gr.3.IMERL.FIng.5. Dr. Cabana, Álvaro – Instituto de Fundamentos y Métodos en Psicología, Facultad de Psicología – CVUy, clic aquí.
+- score: 10 (nombre, kw:psicologia, kw:cibpsi, kw:cicada, kw:facultad, uy)
+- vote: `no`
+
+### [ ] s/f · github.com
+
+**almadana (Álvaro Cabana) · GitHub**
+
+- id: `b6a907d1c938`
+- url: https://github.com/almadana
+- extracto: Cognitive Data Scientist at Center for Basic Research in Psychology (CIBPsi) and Interdisciplinary Center for Data Science and Machine Learning (CICADA) - almadana.Unversidad de la República. Montevideo, Uruguay. @cabana_alvaro.
+- score: 9 (nombre, nombre-en-título, kw:cibpsi, kw:cicada)
+- vote: `no`
+
+### [ ] s/f · gptzone.net
+
+**Sam Altman Presume de una IA Avanzada, pero Investigadores...**
+
+- id: `0438bd4296b7`
+- url: https://gptzone.net/curiosidades-ia/ia-avanzada-problema-cognitivo-chatgpt/
+- extracto: El psicólogo uruguayo Álvaro Cabana, del CibPsi de la Universidad de la República, valora positivamente el diseño del estudio. Destaca la secuencia de experimentos: primero comparan productos tal y como se usan en la vida real, luego controlan el contenido con textos...
+- score: 9 (nombre, kw:psicologo, kw:psicologo, kw:cibpsi, kw:investigador)
+- vote: `no`
+
+### [ ] s/f · teapaw.org
+
+**Proyecto Lexicón (@lexicon_uy) | teapawt**
+
+- id: `acafdd478035`
+- url: https://www.teapaw.org/lexicon_uy
+- extracto: Álvaro Cabana (@cabana_alvaro) profile picture Álvaro Cabana@cabana_alvaro29 Sep 2023. En las Jornadas de la @SocNeuroUy estamos con pósters 27 y 28 con los genios de @a_wee_lady y @LentoBio Cerebro y Lenguaje para todos!!〰.
+- score: 9 (nombre, kw:lexicon, kw:lexicon, kw:cerebro, kw:lenguaje)
+- vote: `no`
+
+### [ ] s/f · Facultad de Psicología
+
+**Docentes | Facultad de Psicologia**
+
+- id: `6f6663258ffe`
+- url: https://www.psico.edu.uy/ensenanza/posgrado/docentes
+- extracto: Dr. Álvaro Cabana (Instituto de Fundamentos y Métodos en Psicología).
+- score: 8 (nombre, kw:psicologia, kw:facultad, uy)
+- vote: `no`
+
 ### [ ] s/f · Facultad de Psicología
 
 **"Docentes alertan que la inteligencia artificial obliga a la universidad......**
@@ -302,6 +450,66 @@ _Ninguno._
 - url: https://psico.edu.uy/presencias-en-medios/docentes-alertan-que-la-inteligencia-artificial-obliga-la-universidad-repensar
 - extracto: Fotografía Álvaro Cabana. Temática. Inteligencia Artificial.Cabana consideró que la IA ya se instaló en la educación antes de que existieran respuestas institucionales. “Los usuarios entran en contacto con estas herramientas antes de que haya una respuesta institucional”, señaló.
 - score: 8 (nombre, kw:psicologia, kw:facultad, uy)
+- vote: `no`
+
+### [ ] s/f · redalyc.org
+
+**Editorial**
+
+- id: `73b0fe3f8244`
+- url: https://www.redalyc.org/journal/4758/475869211001/
+- extracto: Álvaro Cabana Por Comité Editorial. Facultad de Psicología, Uruguay. Daniel Camparo Por Comité Editorial.
+- score: 7 (nombre, kw:psicologia, kw:facultad)
+- vote: `no`
+
+### [ ] s/f · hitmos.me
+
+**Callejon Oscuro (Alvaro Cabana)**
+
+- id: `78b5acf22e17`
+- url: https://hitmos.me/song/71816869
+- extracto: Callejon Oscuro. Alvaro Cabana. 06:26. Слушать. Скачать MP3.
+- score: 7 (nombre, nombre-en-título)
+- vote: `no`
+
+### [ ] s/f · la diaria
+
+**Artículos sobre Guiad | la diaria**
+
+- id: `81f3ef20ea1a`
+- url: https://ladiaria.com.uy/tags/guiad/
+- extracto: Según el investigador Álvaro Cabana, si las medidas se aplican “en el momento preciso” y con acatamiento de la población, son efectivas...
+- score: 7 (nombre, kw:investigador, uy)
+- vote: `no`
+
+### [ ] s/f · music.apple.com
+
+**Alvaro Cabana en Apple Music**
+
+- id: `3635f5ec13da`
+- url: https://music.apple.com/ar/artist/alvaro-cabana/406407088
+- extracto: Escucha música de Alvaro Cabana en Apple Music.Toroidal Disco - Single · 2025. Gruv Vudu (Alvaro Cabana & Frankydrama Remix). Cosmic Truth · 2025. Ahora (Elfenberg's Come Down Mix).
+- score: 7 (nombre, nombre-en-título)
+- vote: `no`
+
+### [ ] s/f · shazam.com
+
+**Alvaro Cabana**
+
+- id: `629ad4c5761d`
+- url: https://www.shazam.com/artist/alvaro-cabana/406407088
+- extracto: Discover more about Alvaro Cabana on Shazam! View top songs, latest releases, music videos, similar artists and more!Listen to Alvaro Cabana, watch music videos, read bio, see tour dates & more!
+- score: 7 (nombre, nombre-en-título)
+- vote: `no`
+
+### [ ] s/f · muzgod.org
+
+**Dama S Damas Salon (Alvaro**
+
+- id: `02b8882bbb99`
+- url: https://muzgod.org/tracks/Dama+S+Damas+Salon+(Alvaro
+- extracto: Результаты поиска "Dama S Damas Salon Alvaro" (найдено 188 песен). Треки по запросу.Слушать. Скачать 04:28. Damon Jee, Alvaro Cabana, Holographic Planes.
+- score: 5 (nombre)
 - vote: `no`
 
 ### [ ] s/f · Facultad de Psicología

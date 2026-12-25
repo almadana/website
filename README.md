@@ -61,6 +61,8 @@ quarto render publi.qmd
 
 El script lee el ORCID en `scripts/orcid.yml`, descarga las obras públicas y escribe `data/publications.json` + `data/publications.qmd`. En corridas siguientes informa qué títulos son nuevos o se quitaron.
 
+Algunas publicaciones no tienen el ORCID cargado y no aparecen en esa sincronización. Esas van a mano en `data/publications_extra.json`, revisadas contra Google Scholar. El script las fusiona: no pisa lo que ya está en ORCID, salvo que el extra sea la versión publicada de un preprint. Google Scholar no se consulta solo: no tiene API estable y suele cortar con captcha.
+
 ## Actualizar prensa (candidatos + votos)
 
 ```bash

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,14 +39,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./assets/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a984869448fb007b6d1fd2f09e88206d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-252164ae9df583813f86677e906a6e89.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,19 +84,18 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="custom.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Álvaro Cabana</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Buscar"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -150,6 +153,7 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -161,7 +165,7 @@ ul.task-list li input[type="checkbox"] {
         
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -187,13 +191,17 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="pub-list">
 <!-- Generado por scripts/sync_orcid.py — no editar a mano -->
-<p>Fuente: <a href="https://orcid.org/0000-0002-8637-290X">ORCID 0000-0002-8637-290X</a>.</p>
+<p>Fuente: <a href="https://orcid.org/0000-0002-8637-290X">ORCID 0000-0002-8637-290X</a>. Algunas publicaciones que no están en ORCID se agregan a partir de <a href="https://scholar.google.com/citations?user=pYL8AngAAAAJ">Google Scholar</a>.</p>
 <section id="section" class="level2">
 <h2 class="anchored" data-anchor-id="section">2026</h2>
 <ul>
+<li><a href="https://doi.org/10.1162/IMAG.a.1468"><strong>What drives intersubject correlation of EEG during auditory narratives?</strong></a> · Emilia Fló, Álvaro Cabana, Juan Valle-Lisboa, Damian Cruse, Jens Madsen, Lucas C. Parra y Jacobo D. Sitt · <em>Imaging Neuroscience</em> · <code>Artículo</code></li>
+<li><a href="https://doi.org/10.31234/osf.io/vc4us_v1"><strong>Trauma, Cannabis Use and Attenuated Psychotic Symptoms: A Mediation Model in the Uruguayan General Population</strong></a> · Richard Rodriguez, Celia Ceballos-Munuera, Paul Ruiz, Juan F. Rodriguez-Testal y Álvaro Cabana · <code>Preprint</code></li>
+<li><a href="https://doi.org/10.1162/IMAG.a.1363"><strong>Social approach-avoidance conflict: Behavioural, emotional, and neural correlates along a depression–social anxiety spectrum</strong></a> · Francisco Cervantes Constantino, Alejo Acuña, Catalina Fernandez, Michelle Guillen, Laura Mendaro, Antonella Brandani, Sebastián Morales, Alfonso Pérez, Javier Mattos, Enrique Cuña, Margarita García-Fontes, Álvaro Cabana, Jorge L. Armony, Michael Gaebler y Victoria B. Gradin · <em>Imaging Neuroscience</em> · <code>Artículo</code></li>
+<li><a href="https://escholarship.org/uc/item/8383t7zc"><strong>Mapping Verb Meaning in Space: Spatial Feature Norms for Rioplatense Spanish Verbs</strong></a> · María Noel Macedo, Roberto Aguirre y Álvaro Cabana · <em>Proceedings of the Annual Meeting of the Cognitive Science Society</em> · <code>Congreso</code></li>
 <li><a href="https://doi.org/10.3758/s13428-026-03050-9"><strong>Automatic quantification of lexical ambiguity using large-scale word association data</strong></a> · Ignacio Iglesias, Blair C. Armstrong, Julieta Laurino, Laura Kaczer y Álvaro Cabana · <em>Behavior Research Methods</em> · <code>Artículo</code></li>
-<li><a href="https://doi.org/10.64898/2026.02.19.706583"><strong>What drives intersubject correlation of EEG during auditory narratives?</strong></a> · Emilia Fló, Álvaro Cabana, Juan Valle-Lisboa, Damian Cruse, Jens Madsen, Lucas C. Parra y Jacobo Sitt · <code>Preprint</code></li>
 <li><a href="https://doi.org/10.31234/osf.io/p4x73_v1"><strong>The Author Recognition Test for Rioplatense Spanish</strong></a> · Eleonora Achugar, Catalina Etcheverry y Álvaro Cabana · <code>Preprint</code></li>
+<li><a href="https://doi.org/10.1038/s41562-025-02254-x"><strong>Measuring the semantic priming effect across many languages</strong></a> · Erin M. Buchanan y colaboradores · <em>Nature Human Behaviour</em> · <code>Artículo</code></li>
 <li><a href="https://doi.org/10.1080/09524622.2025.2597859"><strong>Environmental drivers of calling activity in a southern subtropical anuran assemblage: insights from passive acoustic monitoring</strong></a> · Paula Pouso, Álvaro Cabana y Clara Nieto Methol · <em>Bioacoustics</em> · <code>Artículo</code></li>
 </ul>
 </section>
@@ -202,18 +210,22 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><a href="https://doi.org/10.1016/j.scog.2025.100379"><strong>Relationship between cognitive reserve (education), social cognition and negative symptoms</strong></a> · Sebastián Lema Spinelli, Juan Francisco Rodríguez-Testal, Álvaro Cabana, Sandra Romano y Leonel Gómez-Sena · <em>Schizophrenia Research: Cognition</em> · <code>Artículo</code></li>
 <li><a href="https://doi.org/10.31234/osf.io/rf59k_v1"><strong>Tracing the Dynamics and Content of Ruminative Thought using the FAST Paradigm</strong></a> · Favio Dauría, Choong-Wan Woo, Álvaro Cabana y Victoria Gradin · <code>Preprint</code></li>
+<li><a href="https://doi.org/10.1093/scan/nsaf012"><strong>Increased default mode network activation in depression and social anxiety during upward social comparison</strong></a> · Alejo Acuña, Sebastián Morales, Laura Uriarte-Gaspari, Nara Aguirre, Antonella Brandani, Natalia Huart, Javier Mattos, Alfonso Pérez, Enrique Cuña, Gordon Waiter, Douglas Steele, Jorge L. Armony, Margarita García-Fontes, Álvaro Cabana y Victoria B. Gradin · <em>Social Cognitive and Affective Neuroscience</em> · <code>Artículo</code></li>
 </ul>
 </section>
 <section id="section-2" class="level2">
 <h2 class="anchored" data-anchor-id="section-2">2024</h2>
 <ul>
+<li><a href="https://doi.org/10.1093/pnasnexus/pgae531"><strong>Predicting attentional focus: Heartbeat-evoked responses and brain dynamics during interoceptive and exteroceptive processing</strong></a> · Emilia Fló, Laouen Belloli, Álvaro Cabana, Alessia Ruyant-Belabbas, Lise Jodaitis, Melanie Valente, Benjamin Rohaut, Lionel Naccache, Mario Rosanova, Angela Comanducci, Thomas Andrillon y Jacobo Sitt · <em>PNAS Nexus</em> · <code>Artículo</code></li>
 <li><a href="https://doi.org/10.1111/psyp.14643"><strong>Event‐related potentials of social comparisons in depression and social anxiety</strong></a> · Valentina Paz, Eliana Nicolaisen‐Sobesky, Gabriela Fernández‐Theoduloz, Alfonso Pérez, Francisco Cervantes&nbsp;Constantino, Eduardo Martínez‐Montes, Dominique Kessel, Álvaro Cabana y Victoria B. Gradin · <em>Psychophysiology</em> · <code>Artículo</code></li>
+<li><a href="https://doi.org/10.1016/j.yhbeh.2023.105446"><strong>Vasotocin but not isotocin is involved in the emergence of the dominant-subordinate status in males of the weakly electric fish, Gymnotus omarorum</strong></a> · Paula Pouso, Álvaro Cabana, Virginia Francia y Ana Silva · <em>Hormones and Behavior</em> · <code>Artículo</code></li>
 </ul>
 </section>
 <section id="section-3" class="level2">
 <h2 class="anchored" data-anchor-id="section-3">2023</h2>
 <ul>
-<li><a href="https://doi.org/10.1101/2023.11.03.565584"><strong>Predicting Attentional Focus: Heartbeat-Evoked Responses and Brain Dynamics During Interoceptive and Exteroceptive Information Processing</strong></a> · Emilia Flo, Laouen Belloli, Alvaro Cabana, Alessia Ruyan-Belabbas, Lise Jodaitis, Melanie Valente, Benjamin Rohaut, Lionel Naccache, Mario Rosanova, Angela Comanducci, Thomas Andrillon y Jacobo Sitt · <code>Preprint</code></li>
+<li><a href="https://doi.org/10.3389/fpsyg.2023.1200065"><strong>Voice pitch is negatively associated with sociosexual behavior in males but not in females</strong></a> · Álvaro Mailhos, Damián-Amaro Egea-Caparrós, Álvaro Cabana y Francisco Martínez-Sánchez · <em>Frontiers in Psychology</em> · <code>Artículo</code></li>
+<li><a href="https://doi.org/10.1162/opmi_a_00081"><strong>The Pandemic in Words: Tracking Fast Semantic Changes via a Large-Scale Word Association Task</strong></a> · Julieta Laurino, Simon De Deyne, Álvaro Cabana y Laura Kaczer · <em>Open Mind</em> · <code>Artículo</code></li>
 <li><a href="http://www.scopus.com/inward/record.url?eid=2-s2.0-85149977058&amp;partnerID=MN8TOARS"><strong>The “Small World of Words” free association norms for Rioplatense Spanish</strong></a> · Cabana, Á., Zugarramurdi, C., Valle-Lisboa, J.C. y De Deyne, S. · <em>Behavior Research Methods</em> · <code>Artículo</code></li>
 <li><a href="http://www.scopus.com/inward/record.url?eid=2-s2.0-85148622736&amp;partnerID=MN8TOARS"><strong>Involvement of neuropeptidergic neurons in the establishment of dominance in a teleost model of non-breeding aggression: neuropeptide-specific and status-dependent actions</strong></a> · Pouso, P., Cabana, Á., Francia, V. y Silva, A. · <em>ResearchSquare</em> · <code>Otro</code></li>
 <li><a href="http://www.scopus.com/inward/record.url?eid=2-s2.0-85158039361&amp;partnerID=MN8TOARS"><strong>Event-related potentials during the ultimatum game in people with symptoms of depression and/or social anxiety</strong></a> · Nicolaisen-Sobesky, E., Paz, V., Cervantes-Constantino, F., Fernández-Theoduloz, G., Pérez, A., Martínez-Montes, E., Kessel, D., Cabana, Á. y Gradin, V.B. · <em>Psychophysiology</em> · <code>Artículo</code></li>
@@ -230,12 +242,14 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="section-5">2021</h2>
 <ul>
 <li><a href="https://doi.org/10.1080/17470919.2020.1859410"><strong>Neural processing of iterated prisoner’s dilemma outcomes indicates next-round choice and speed to reciprocate cooperation</strong></a> · Francisco Cervantes Constantino, Santiago Garat, Eliana Nicolaisen-Sobesky, Valentina Paz, Eduardo Martínez-Montes, Dominique Kessel, Álvaro Cabana y Victoria B. Gradin · <em>Social Neuroscience</em> · <code>Artículo</code></li>
+<li><a href="https://guiad-covid.github.io/publication/nota11/"><strong>Efecto de la reducción de movilidad en la segunda ola de COVID-19</strong></a> · Álvaro Cabana, Lorena Etcheverry, Daniel Herrera, María Inés Fariello, Paola Bermolen y Marcelo Fiori · <em>GUIAD-COVID-19</em> · <code>Reporte</code></li>
 <li><a href="http://www.scopus.com/inward/record.url?eid=2-s2.0-85123851111&amp;partnerID=MN8TOARS"><strong>Assessing the impact of mobility reduction in the second wave of COVID-19.</strong></a> · Cabana, Á., Etcheverry, L., Fariello, M.I., Bermolen, P. y Fiori, M. · <em>Proceedings - 2021 47th Latin American Computing Conference, CLEI 2021</em> · <code>Congreso</code></li>
 </ul>
 </section>
 <section id="section-6" class="level2">
 <h2 class="anchored" data-anchor-id="section-6">2020</h2>
 <ul>
+<li><a href="https://cognitivesciencesociety.org/cogsci20/papers/0609/index.html"><strong>Exploring demographic differences in a large-scale study of Spanish word association norms: The role of age, gender, and nationality</strong></a> · Gabriel Blanco-Gomez, Simon De Deyne, Álvaro Cabana y Blair C. Armstrong · <em>Proceedings of the Annual Meeting of the Cognitive Science Society</em> · <code>Congreso</code></li>
 <li><a href="http://www.scopus.com/inward/record.url?eid=2-s2.0-85088997154&amp;partnerID=MN8TOARS"><strong>EEG signatures of elementary composition: Disentangling genuine composition and expectancy processes</strong></a> · Fló, E., Cabana, Á. y Valle-Lisboa, J.C. · <em>Brain and Language</em> · <code>Artículo</code></li>
 <li><a href="http://www.scopus.com/inward/record.url?eid=2-s2.0-85099743715&amp;partnerID=MN8TOARS"><strong>Containment to outbreak tipping points in COVID-19</strong></a> · Arim, M., Herrera-Esposito, D., Bermolen, P., Cabana, Á., Fariello, M.I., Lima, M. y Romero, H. · <em>medRxiv</em> · <code>Otro</code></li>
 <li><a href="http://www.scopus.com/inward/record.url?eid=2-s2.0-85139508409&amp;partnerID=MN8TOARS"><strong>A Cross-linguistic Study into the Contribution of Affective Connotation in the Lexico-semantic Representation of Concrete and Abstract Concepts</strong></a> · De Deyne, S., Cabana, Á., Li, B., Cai, Q. y McKague, M. · <em>Proceedings for the 42nd Annual Meeting of the Cognitive Science Society: Developing a Mind: Learning in Humans, Animals, and Machines, CogSci 2020</em> · <code>Congreso</code></li>
@@ -267,17 +281,38 @@ ul.task-list li input[type="checkbox"] {
 <section id="section-10" class="level2">
 <h2 class="anchored" data-anchor-id="section-10">2014</h2>
 <ul>
+<li><a href="https://www.anep.edu.uy/sites/default/files/images/Archivos/publicaciones-direcciones/Politicas-linguisticas/publicaciones/fla/7fla.pdf"><strong>Estudios acerca del léxico mental</strong></a> · Camila Zugarramurdi, Emilia Fló, Álvaro Cabana y Juan Valle Lisboa · <em>Séptimo Foro de Lenguas de ANEP</em> · <code>Capítulo</code></li>
 <li><a href="http://www.scopus.com/inward/record.url?eid=2-s2.0-84897115514&amp;partnerID=MN8TOARS"><strong>A modular approach to language production: Models and facts</strong></a> · Valle-Lisboa, J.C., Pomi, A., Cabana, T., Elvevåg, B. y Mizraji, E. · <em>Cortex</em> · <code>Artículo</code></li>
 </ul>
 </section>
 <section id="section-11" class="level2">
-<h2 class="anchored" data-anchor-id="section-11">2011</h2>
+<h2 class="anchored" data-anchor-id="section-11">2013</h2>
 <ul>
-<li><a href="http://www.scopus.com/inward/record.url?eid=2-s2.0-80051781059&amp;partnerID=MN8TOARS"><strong>Detecting order-disorder transitions in discourse: Implications for schizophrenia</strong></a> · Cabana, Á., Valle-Lisboa, J.C., Elvevåg, B. y Mizraji, E. · <em>Schizophrenia Research</em> · <code>Artículo</code></li>
+<li><a href="https://mindmodeling.org/cogsci2013/papers/0711/index.html"><strong>The representation of polysemous words in semantic and episodic memory</strong></a> · Álvaro Cabana, Camila Zugarramurdi y Juan Valle-Lisboa · <em>Proceedings of the Annual Meeting of the Cognitive Science Society</em> · <code>Congreso</code></li>
+<li><a href="https://mindmodeling.org/cogsci2013/papers/0996/index.html"><strong>On the different types of information stored in the lexicon and their neural bases</strong></a> · Camila Zugarramurdi, Álvaro Cabana y Juan Valle-Lisboa · <em>Proceedings of the Annual Meeting of the Cognitive Science Society</em> · <code>Congreso</code></li>
 </ul>
 </section>
 <section id="section-12" class="level2">
-<h2 class="anchored" data-anchor-id="section-12">2008</h2>
+<h2 class="anchored" data-anchor-id="section-12">2011</h2>
+<ul>
+<li><a href="https://escholarship.org/uc/item/32m745gw"><strong>Encoding word-order and semantic information using modular neural networks</strong></a> · Álvaro Cabana, Juan Valle-Lisboa y Eduardo Mizraji · <em>Proceedings of the Annual Meeting of the Cognitive Science Society</em> · <code>Congreso</code></li>
+<li><a href="http://www.scopus.com/inward/record.url?eid=2-s2.0-80051781059&amp;partnerID=MN8TOARS"><strong>Detecting order-disorder transitions in discourse: Implications for schizophrenia</strong></a> · Cabana, Á., Valle-Lisboa, J.C., Elvevåg, B. y Mizraji, E. · <em>Schizophrenia Research</em> · <code>Artículo</code></li>
+</ul>
+</section>
+<section id="section-13" class="level2">
+<h2 class="anchored" data-anchor-id="section-13">2010</h2>
+<ul>
+<li><a href="https://www.uruguay-ciencia.com/articulos/UC10/PatologiaPsiquiatricaUC10.pdf"><strong>Campo de prueba para la patología psiquiátrica</strong></a> · Andrés Pomi, Juan Carlos Valle-Lisboa, Eduardo Mizraji y Álvaro Cabana · <em>Uruguay Ciencia</em> · <code>Artículo</code></li>
+</ul>
+</section>
+<section id="section-14" class="level2">
+<h2 class="anchored" data-anchor-id="section-14">2009</h2>
+<ul>
+<li><a href="https://hdl.handle.net/20.500.12008/4103"><strong>Representación de la estructura del lenguaje escrito mediante grafos y espacios semánticos</strong></a> · Álvaro Cabana · <em>Universidad de la República, Facultad de Ciencias, PEDECIBA</em> · <code>Tesis</code></li>
+</ul>
+</section>
+<section id="section-15" class="level2">
+<h2 class="anchored" data-anchor-id="section-15">2008</h2>
 <ul>
 <li><a href="http://www.scopus.com/inward/record.url?eid=2-s2.0-55349117760&amp;partnerID=MN8TOARS"><strong>Looking for robust properties in the growth of an academic network: The case of the Uruguayan biological research community</strong></a> · Cabana, Á., Mizraji, E., Pomi, A. y Valle-Lisboa, J.C. · <em>Journal of Biological Physics</em> · <code>Artículo</code></li>
 </ul>
@@ -361,11 +396,30 @@ ul.task-list li input[type="checkbox"] {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/alvarocabana\.uy");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -379,8 +433,70 @@ ul.task-list li input[type="checkbox"] {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -394,6 +510,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -556,44 +673,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -691,6 +818,9 @@ ul.task-list li input[type="checkbox"] {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

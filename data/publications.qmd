@@ -1,26 +1,34 @@
 <!-- Generado por scripts/sync_orcid.py — no editar a mano -->
 
-Fuente: [ORCID 0000-0002-8637-290X](https://orcid.org/0000-0002-8637-290X).
+Fuente: [ORCID 0000-0002-8637-290X](https://orcid.org/0000-0002-8637-290X). Algunas publicaciones que no están en ORCID se agregan a partir de [Google Scholar](https://scholar.google.com/citations?user=pYL8AngAAAAJ).
 
 ## 2026
 
+- [**What drives intersubject correlation of EEG during auditory narratives?**](https://doi.org/10.1162/IMAG.a.1468) · Emilia Fló, Álvaro Cabana, Juan Valle-Lisboa, Damian Cruse, Jens Madsen, Lucas C. Parra y Jacobo D. Sitt · *Imaging Neuroscience* · `Artículo`
+- [**Trauma, Cannabis Use and Attenuated Psychotic Symptoms: A Mediation Model in the Uruguayan General Population**](https://doi.org/10.31234/osf.io/vc4us_v1) · Richard Rodriguez, Celia Ceballos-Munuera, Paul Ruiz, Juan F. Rodriguez-Testal y Álvaro Cabana · `Preprint`
+- [**Social approach-avoidance conflict: Behavioural, emotional, and neural correlates along a depression–social anxiety spectrum**](https://doi.org/10.1162/IMAG.a.1363) · Francisco Cervantes Constantino, Alejo Acuña, Catalina Fernandez, Michelle Guillen, Laura Mendaro, Antonella Brandani, Sebastián Morales, Alfonso Pérez, Javier Mattos, Enrique Cuña, Margarita García-Fontes, Álvaro Cabana, Jorge L. Armony, Michael Gaebler y Victoria B. Gradin · *Imaging Neuroscience* · `Artículo`
+- [**Mapping Verb Meaning in Space: Spatial Feature Norms for Rioplatense Spanish Verbs**](https://escholarship.org/uc/item/8383t7zc) · María Noel Macedo, Roberto Aguirre y Álvaro Cabana · *Proceedings of the Annual Meeting of the Cognitive Science Society* · `Congreso`
 - [**Automatic quantification of lexical ambiguity using large-scale word association data**](https://doi.org/10.3758/s13428-026-03050-9) · Ignacio Iglesias, Blair C. Armstrong, Julieta Laurino, Laura Kaczer y Álvaro Cabana · *Behavior Research Methods* · `Artículo`
-- [**What drives intersubject correlation of EEG during auditory narratives?**](https://doi.org/10.64898/2026.02.19.706583) · Emilia Fló, Álvaro Cabana, Juan Valle-Lisboa, Damian Cruse, Jens Madsen, Lucas C. Parra y Jacobo Sitt · `Preprint`
 - [**The Author Recognition Test for Rioplatense Spanish**](https://doi.org/10.31234/osf.io/p4x73_v1) · Eleonora Achugar, Catalina Etcheverry y Álvaro Cabana · `Preprint`
+- [**Measuring the semantic priming effect across many languages**](https://doi.org/10.1038/s41562-025-02254-x) · Erin M. Buchanan y colaboradores · *Nature Human Behaviour* · `Artículo`
 - [**Environmental drivers of calling activity in a southern subtropical anuran assemblage: insights from passive acoustic monitoring**](https://doi.org/10.1080/09524622.2025.2597859) · Paula Pouso, Álvaro Cabana y Clara Nieto Methol · *Bioacoustics* · `Artículo`
 
 ## 2025
 
 - [**Relationship between cognitive reserve (education), social cognition and negative symptoms**](https://doi.org/10.1016/j.scog.2025.100379) · Sebastián Lema Spinelli, Juan Francisco Rodríguez-Testal, Álvaro Cabana, Sandra Romano y Leonel Gómez-Sena · *Schizophrenia Research: Cognition* · `Artículo`
 - [**Tracing the Dynamics and Content of Ruminative Thought using the FAST Paradigm**](https://doi.org/10.31234/osf.io/rf59k_v1) · Favio Dauría, Choong-Wan Woo, Álvaro Cabana y Victoria Gradin · `Preprint`
+- [**Increased default mode network activation in depression and social anxiety during upward social comparison**](https://doi.org/10.1093/scan/nsaf012) · Alejo Acuña, Sebastián Morales, Laura Uriarte-Gaspari, Nara Aguirre, Antonella Brandani, Natalia Huart, Javier Mattos, Alfonso Pérez, Enrique Cuña, Gordon Waiter, Douglas Steele, Jorge L. Armony, Margarita García-Fontes, Álvaro Cabana y Victoria B. Gradin · *Social Cognitive and Affective Neuroscience* · `Artículo`
 
 ## 2024
 
+- [**Predicting attentional focus: Heartbeat-evoked responses and brain dynamics during interoceptive and exteroceptive processing**](https://doi.org/10.1093/pnasnexus/pgae531) · Emilia Fló, Laouen Belloli, Álvaro Cabana, Alessia Ruyant-Belabbas, Lise Jodaitis, Melanie Valente, Benjamin Rohaut, Lionel Naccache, Mario Rosanova, Angela Comanducci, Thomas Andrillon y Jacobo Sitt · *PNAS Nexus* · `Artículo`
 - [**Event‐related potentials of social comparisons in depression and social anxiety**](https://doi.org/10.1111/psyp.14643) · Valentina Paz, Eliana Nicolaisen‐Sobesky, Gabriela Fernández‐Theoduloz, Alfonso Pérez, Francisco Cervantes Constantino, Eduardo Martínez‐Montes, Dominique Kessel, Álvaro Cabana y Victoria B. Gradin · *Psychophysiology* · `Artículo`
+- [**Vasotocin but not isotocin is involved in the emergence of the dominant-subordinate status in males of the weakly electric fish, Gymnotus omarorum**](https://doi.org/10.1016/j.yhbeh.2023.105446) · Paula Pouso, Álvaro Cabana, Virginia Francia y Ana Silva · *Hormones and Behavior* · `Artículo`
 
 ## 2023
 
-- [**Predicting Attentional Focus: Heartbeat-Evoked Responses and Brain Dynamics During Interoceptive and Exteroceptive Information Processing**](https://doi.org/10.1101/2023.11.03.565584) · Emilia Flo, Laouen Belloli, Alvaro Cabana, Alessia Ruyan-Belabbas, Lise Jodaitis, Melanie Valente, Benjamin Rohaut, Lionel Naccache, Mario Rosanova, Angela Comanducci, Thomas Andrillon y Jacobo Sitt · `Preprint`
+- [**Voice pitch is negatively associated with sociosexual behavior in males but not in females**](https://doi.org/10.3389/fpsyg.2023.1200065) · Álvaro Mailhos, Damián-Amaro Egea-Caparrós, Álvaro Cabana y Francisco Martínez-Sánchez · *Frontiers in Psychology* · `Artículo`
+- [**The Pandemic in Words: Tracking Fast Semantic Changes via a Large-Scale Word Association Task**](https://doi.org/10.1162/opmi_a_00081) · Julieta Laurino, Simon De Deyne, Álvaro Cabana y Laura Kaczer · *Open Mind* · `Artículo`
 - [**The "Small World of Words" free association norms for Rioplatense Spanish**](http://www.scopus.com/inward/record.url?eid=2-s2.0-85149977058&partnerID=MN8TOARS) · Cabana, Á., Zugarramurdi, C., Valle-Lisboa, J.C. y De Deyne, S. · *Behavior Research Methods* · `Artículo`
 - [**Involvement of neuropeptidergic neurons in the establishment of dominance in a teleost model of non-breeding aggression: neuropeptide-specific and status-dependent actions**](http://www.scopus.com/inward/record.url?eid=2-s2.0-85148622736&partnerID=MN8TOARS) · Pouso, P., Cabana, Á., Francia, V. y Silva, A. · *ResearchSquare* · `Otro`
 - [**Event-related potentials during the ultimatum game in people with symptoms of depression and/or social anxiety**](http://www.scopus.com/inward/record.url?eid=2-s2.0-85158039361&partnerID=MN8TOARS) · Nicolaisen-Sobesky, E., Paz, V., Cervantes-Constantino, F., Fernández-Theoduloz, G., Pérez, A., Martínez-Montes, E., Kessel, D., Cabana, Á. y Gradin, V.B. · *Psychophysiology* · `Artículo`
@@ -33,10 +41,12 @@ Fuente: [ORCID 0000-0002-8637-290X](https://orcid.org/0000-0002-8637-290X).
 ## 2021
 
 - [**Neural processing of iterated prisoner’s dilemma outcomes indicates next-round choice and speed to reciprocate cooperation**](https://doi.org/10.1080/17470919.2020.1859410) · Francisco Cervantes Constantino, Santiago Garat, Eliana Nicolaisen-Sobesky, Valentina Paz, Eduardo Martínez-Montes, Dominique Kessel, Álvaro Cabana y Victoria B. Gradin · *Social Neuroscience* · `Artículo`
+- [**Efecto de la reducción de movilidad en la segunda ola de COVID-19**](https://guiad-covid.github.io/publication/nota11/) · Álvaro Cabana, Lorena Etcheverry, Daniel Herrera, María Inés Fariello, Paola Bermolen y Marcelo Fiori · *GUIAD-COVID-19* · `Reporte`
 - [**Assessing the impact of mobility reduction in the second wave of COVID-19.**](http://www.scopus.com/inward/record.url?eid=2-s2.0-85123851111&partnerID=MN8TOARS) · Cabana, Á., Etcheverry, L., Fariello, M.I., Bermolen, P. y Fiori, M. · *Proceedings - 2021 47th Latin American Computing Conference, CLEI 2021* · `Congreso`
 
 ## 2020
 
+- [**Exploring demographic differences in a large-scale study of Spanish word association norms: The role of age, gender, and nationality**](https://cognitivesciencesociety.org/cogsci20/papers/0609/index.html) · Gabriel Blanco-Gomez, Simon De Deyne, Álvaro Cabana y Blair C. Armstrong · *Proceedings of the Annual Meeting of the Cognitive Science Society* · `Congreso`
 - [**EEG signatures of elementary composition: Disentangling genuine composition and expectancy processes**](http://www.scopus.com/inward/record.url?eid=2-s2.0-85088997154&partnerID=MN8TOARS) · Fló, E., Cabana, Á. y Valle-Lisboa, J.C. · *Brain and Language* · `Artículo`
 - [**Containment to outbreak tipping points in COVID-19**](http://www.scopus.com/inward/record.url?eid=2-s2.0-85099743715&partnerID=MN8TOARS) · Arim, M., Herrera-Esposito, D., Bermolen, P., Cabana, Á., Fariello, M.I., Lima, M. y Romero, H. · *medRxiv* · `Otro`
 - [**A Cross-linguistic Study into the Contribution of Affective Connotation in the Lexico-semantic Representation of Concrete and Abstract Concepts**](http://www.scopus.com/inward/record.url?eid=2-s2.0-85139508409&partnerID=MN8TOARS) · De Deyne, S., Cabana, Á., Li, B., Cai, Q. y McKague, M. · *Proceedings for the 42nd Annual Meeting of the Cognitive Science Society: Developing a Mind: Learning in Humans, Animals, and Machines, CogSci 2020* · `Congreso`
@@ -60,11 +70,26 @@ Fuente: [ORCID 0000-0002-8637-290X](https://orcid.org/0000-0002-8637-290X).
 
 ## 2014
 
+- [**Estudios acerca del léxico mental**](https://www.anep.edu.uy/sites/default/files/images/Archivos/publicaciones-direcciones/Politicas-linguisticas/publicaciones/fla/7fla.pdf) · Camila Zugarramurdi, Emilia Fló, Álvaro Cabana y Juan Valle Lisboa · *Séptimo Foro de Lenguas de ANEP* · `Capítulo`
 - [**A modular approach to language production: Models and facts**](http://www.scopus.com/inward/record.url?eid=2-s2.0-84897115514&partnerID=MN8TOARS) · Valle-Lisboa, J.C., Pomi, A., Cabana, T., Elvevåg, B. y Mizraji, E. · *Cortex* · `Artículo`
+
+## 2013
+
+- [**The representation of polysemous words in semantic and episodic memory**](https://mindmodeling.org/cogsci2013/papers/0711/index.html) · Álvaro Cabana, Camila Zugarramurdi y Juan Valle-Lisboa · *Proceedings of the Annual Meeting of the Cognitive Science Society* · `Congreso`
+- [**On the different types of information stored in the lexicon and their neural bases**](https://mindmodeling.org/cogsci2013/papers/0996/index.html) · Camila Zugarramurdi, Álvaro Cabana y Juan Valle-Lisboa · *Proceedings of the Annual Meeting of the Cognitive Science Society* · `Congreso`
 
 ## 2011
 
+- [**Encoding word-order and semantic information using modular neural networks**](https://escholarship.org/uc/item/32m745gw) · Álvaro Cabana, Juan Valle-Lisboa y Eduardo Mizraji · *Proceedings of the Annual Meeting of the Cognitive Science Society* · `Congreso`
 - [**Detecting order-disorder transitions in discourse: Implications for schizophrenia**](http://www.scopus.com/inward/record.url?eid=2-s2.0-80051781059&partnerID=MN8TOARS) · Cabana, Á., Valle-Lisboa, J.C., Elvevåg, B. y Mizraji, E. · *Schizophrenia Research* · `Artículo`
+
+## 2010
+
+- [**Campo de prueba para la patología psiquiátrica**](https://www.uruguay-ciencia.com/articulos/UC10/PatologiaPsiquiatricaUC10.pdf) · Andrés Pomi, Juan Carlos Valle-Lisboa, Eduardo Mizraji y Álvaro Cabana · *Uruguay Ciencia* · `Artículo`
+
+## 2009
+
+- [**Representación de la estructura del lenguaje escrito mediante grafos y espacios semánticos**](https://hdl.handle.net/20.500.12008/4103) · Álvaro Cabana · *Universidad de la República, Facultad de Ciencias, PEDECIBA* · `Tesis`
 
 ## 2008
 

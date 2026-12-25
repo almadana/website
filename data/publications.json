@@ -1,8 +1,90 @@
 {
   "orcid_id": "0000-0002-8637-290X",
-  "synced_at": "2026-09-22T02:16:05Z",
-  "count": 29,
+  "synced_at": "2026-12-24T21:19:37Z",
+  "count": 45,
   "publications": [
+    {
+      "put_code": 232140229,
+      "title": "What drives intersubject correlation of EEG during auditory narratives?",
+      "year": 2026,
+      "month": 12,
+      "type": "journal-article",
+      "type_label": "Artículo",
+      "venue": "Imaging Neuroscience",
+      "authors": [
+        "Emilia Fló",
+        "Álvaro Cabana",
+        "Juan Valle-Lisboa",
+        "Damian Cruse",
+        "Jens Madsen",
+        "Lucas C. Parra",
+        "Jacobo D. Sitt"
+      ],
+      "doi": "10.1162/imag.a.1468",
+      "url": "https://doi.org/10.1162/IMAG.a.1468"
+    },
+    {
+      "put_code": 230200503,
+      "title": "Trauma, Cannabis Use and Attenuated Psychotic Symptoms: A Mediation Model in the Uruguayan General Population",
+      "year": 2026,
+      "month": 10,
+      "type": "preprint",
+      "type_label": "Preprint",
+      "venue": null,
+      "authors": [
+        "Richard Rodriguez",
+        "Celia Ceballos-Munuera",
+        "Paul Ruiz",
+        "Juan F. Rodriguez-Testal",
+        "Álvaro Cabana"
+      ],
+      "doi": "10.31234/osf.io/vc4us_v1",
+      "url": "https://doi.org/10.31234/osf.io/vc4us_v1"
+    },
+    {
+      "title": "Social approach-avoidance conflict: Behavioural, emotional, and neural correlates along a depression–social anxiety spectrum",
+      "year": 2026,
+      "month": 9,
+      "type": "journal-article",
+      "venue": "Imaging Neuroscience",
+      "authors": [
+        "Francisco Cervantes Constantino",
+        "Alejo Acuña",
+        "Catalina Fernandez",
+        "Michelle Guillen",
+        "Laura Mendaro",
+        "Antonella Brandani",
+        "Sebastián Morales",
+        "Alfonso Pérez",
+        "Javier Mattos",
+        "Enrique Cuña",
+        "Margarita García-Fontes",
+        "Álvaro Cabana",
+        "Jorge L. Armony",
+        "Michael Gaebler",
+        "Victoria B. Gradin"
+      ],
+      "doi": "10.1162/imag.a.1363",
+      "url": "https://doi.org/10.1162/IMAG.a.1363",
+      "source": "scholar",
+      "type_label": "Artículo"
+    },
+    {
+      "title": "Mapping Verb Meaning in Space: Spatial Feature Norms for Rioplatense Spanish Verbs",
+      "year": 2026,
+      "month": 7,
+      "type": "conference-paper",
+      "venue": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+      "authors": [
+        "María Noel Macedo",
+        "Roberto Aguirre",
+        "Álvaro Cabana"
+      ],
+      "doi": "10.48448/p2ea-ky35",
+      "url": "https://escholarship.org/uc/item/8383t7zc",
+      "source": "scholar",
+      "type_label": "Congreso"
+    },
     {
       "put_code": 217332213,
       "title": "Automatic quantification of lexical ambiguity using large-scale word association data",
@@ -22,26 +104,6 @@
       "url": "https://doi.org/10.3758/s13428-026-03050-9"
     },
     {
-      "put_code": 206290279,
-      "title": "What drives intersubject correlation of EEG during auditory narratives?",
-      "year": 2026,
-      "month": 2,
-      "type": "preprint",
-      "type_label": "Preprint",
-      "venue": null,
-      "authors": [
-        "Emilia Fló",
-        "Álvaro Cabana",
-        "Juan Valle-Lisboa",
-        "Damian Cruse",
-        "Jens Madsen",
-        "Lucas C. Parra",
-        "Jacobo Sitt"
-      ],
-      "doi": "10.64898/2026.02.19.706583",
-      "url": "https://doi.org/10.64898/2026.02.19.706583"
-    },
-    {
       "put_code": 203978122,
       "title": "The Author Recognition Test for Rioplatense Spanish",
       "year": 2026,
@@ -56,6 +118,20 @@
       ],
       "doi": "10.31234/osf.io/p4x73_v1",
       "url": "https://doi.org/10.31234/osf.io/p4x73_v1"
+    },
+    {
+      "title": "Measuring the semantic priming effect across many languages",
+      "year": 2026,
+      "month": 1,
+      "type": "journal-article",
+      "venue": "Nature Human Behaviour",
+      "authors": [
+        "Erin M. Buchanan y colaboradores"
+      ],
+      "doi": "10.1038/s41562-025-02254-x",
+      "url": "https://doi.org/10.1038/s41562-025-02254-x",
+      "source": "scholar",
+      "type_label": "Artículo"
     },
     {
       "put_code": 199427035,
@@ -109,6 +185,59 @@
       "url": "https://doi.org/10.31234/osf.io/rf59k_v1"
     },
     {
+      "title": "Increased default mode network activation in depression and social anxiety during upward social comparison",
+      "year": 2025,
+      "month": 2,
+      "type": "journal-article",
+      "venue": "Social Cognitive and Affective Neuroscience",
+      "authors": [
+        "Alejo Acuña",
+        "Sebastián Morales",
+        "Laura Uriarte-Gaspari",
+        "Nara Aguirre",
+        "Antonella Brandani",
+        "Natalia Huart",
+        "Javier Mattos",
+        "Alfonso Pérez",
+        "Enrique Cuña",
+        "Gordon Waiter",
+        "Douglas Steele",
+        "Jorge L. Armony",
+        "Margarita García-Fontes",
+        "Álvaro Cabana",
+        "Victoria B. Gradin"
+      ],
+      "doi": "10.1093/scan/nsaf012",
+      "url": "https://doi.org/10.1093/scan/nsaf012",
+      "source": "scholar",
+      "type_label": "Artículo"
+    },
+    {
+      "title": "Predicting attentional focus: Heartbeat-evoked responses and brain dynamics during interoceptive and exteroceptive processing",
+      "year": 2024,
+      "month": 11,
+      "type": "journal-article",
+      "venue": "PNAS Nexus",
+      "authors": [
+        "Emilia Fló",
+        "Laouen Belloli",
+        "Álvaro Cabana",
+        "Alessia Ruyant-Belabbas",
+        "Lise Jodaitis",
+        "Melanie Valente",
+        "Benjamin Rohaut",
+        "Lionel Naccache",
+        "Mario Rosanova",
+        "Angela Comanducci",
+        "Thomas Andrillon",
+        "Jacobo Sitt"
+      ],
+      "doi": "10.1093/pnasnexus/pgae531",
+      "url": "https://doi.org/10.1093/pnasnexus/pgae531",
+      "source": "scholar",
+      "type_label": "Artículo"
+    },
+    {
       "put_code": 163074255,
       "title": "Event‐related potentials of social comparisons in depression and social anxiety",
       "year": 2024,
@@ -131,29 +260,55 @@
       "url": "https://doi.org/10.1111/psyp.14643"
     },
     {
-      "put_code": 145997809,
-      "title": "Predicting Attentional Focus: Heartbeat-Evoked Responses and Brain Dynamics During Interoceptive and Exteroceptive Information Processing",
-      "year": 2023,
-      "month": 11,
-      "type": "preprint",
-      "type_label": "Preprint",
-      "venue": null,
+      "title": "Vasotocin but not isotocin is involved in the emergence of the dominant-subordinate status in males of the weakly electric fish, Gymnotus omarorum",
+      "year": 2024,
+      "month": 2,
+      "type": "journal-article",
+      "venue": "Hormones and Behavior",
       "authors": [
-        "Emilia Flo",
-        "Laouen Belloli",
-        "Alvaro Cabana",
-        "Alessia Ruyan-Belabbas",
-        "Lise Jodaitis",
-        "Melanie Valente",
-        "Benjamin Rohaut",
-        "Lionel Naccache",
-        "Mario Rosanova",
-        "Angela Comanducci",
-        "Thomas Andrillon",
-        "Jacobo Sitt"
+        "Paula Pouso",
+        "Álvaro Cabana",
+        "Virginia Francia",
+        "Ana Silva"
       ],
-      "doi": "10.1101/2023.11.03.565584",
-      "url": "https://doi.org/10.1101/2023.11.03.565584"
+      "doi": "10.1016/j.yhbeh.2023.105446",
+      "url": "https://doi.org/10.1016/j.yhbeh.2023.105446",
+      "source": "scholar",
+      "type_label": "Artículo"
+    },
+    {
+      "title": "Voice pitch is negatively associated with sociosexual behavior in males but not in females",
+      "year": 2023,
+      "month": 7,
+      "type": "journal-article",
+      "venue": "Frontiers in Psychology",
+      "authors": [
+        "Álvaro Mailhos",
+        "Damián-Amaro Egea-Caparrós",
+        "Álvaro Cabana",
+        "Francisco Martínez-Sánchez"
+      ],
+      "doi": "10.3389/fpsyg.2023.1200065",
+      "url": "https://doi.org/10.3389/fpsyg.2023.1200065",
+      "source": "scholar",
+      "type_label": "Artículo"
+    },
+    {
+      "title": "The Pandemic in Words: Tracking Fast Semantic Changes via a Large-Scale Word Association Task",
+      "year": 2023,
+      "month": 6,
+      "type": "journal-article",
+      "venue": "Open Mind",
+      "authors": [
+        "Julieta Laurino",
+        "Simon De Deyne",
+        "Álvaro Cabana",
+        "Laura Kaczer"
+      ],
+      "doi": "10.1162/opmi_a_00081",
+      "url": "https://doi.org/10.1162/opmi_a_00081",
+      "source": "scholar",
+      "type_label": "Artículo"
     },
     {
       "put_code": 137228329,
@@ -274,6 +429,25 @@
       "url": "https://doi.org/10.1080/17470919.2020.1859410"
     },
     {
+      "title": "Efecto de la reducción de movilidad en la segunda ola de COVID-19",
+      "year": 2021,
+      "month": 2,
+      "type": "other",
+      "type_label": "Reporte",
+      "venue": "GUIAD-COVID-19",
+      "authors": [
+        "Álvaro Cabana",
+        "Lorena Etcheverry",
+        "Daniel Herrera",
+        "María Inés Fariello",
+        "Paola Bermolen",
+        "Marcelo Fiori"
+      ],
+      "doi": null,
+      "url": "https://guiad-covid.github.io/publication/nota11/",
+      "source": "scholar"
+    },
+    {
       "put_code": 137228331,
       "title": "Assessing the impact of mobility reduction in the second wave of COVID-19.",
       "year": 2021,
@@ -290,6 +464,23 @@
       ],
       "doi": "10.1109/clei53233.2021.9639974",
       "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85123851111&partnerID=MN8TOARS"
+    },
+    {
+      "title": "Exploring demographic differences in a large-scale study of Spanish word association norms: The role of age, gender, and nationality",
+      "year": 2020,
+      "month": 7,
+      "type": "conference-paper",
+      "venue": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+      "authors": [
+        "Gabriel Blanco-Gomez",
+        "Simon De Deyne",
+        "Álvaro Cabana",
+        "Blair C. Armstrong"
+      ],
+      "doi": null,
+      "url": "https://cognitivesciencesociety.org/cogsci20/papers/0609/index.html",
+      "source": "scholar",
+      "type_label": "Congreso"
     },
     {
       "put_code": 137228333,
@@ -500,6 +691,23 @@
       "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84944462917&partnerID=MN8TOARS"
     },
     {
+      "title": "Estudios acerca del léxico mental",
+      "year": 2014,
+      "month": 10,
+      "type": "book-chapter",
+      "venue": "Séptimo Foro de Lenguas de ANEP",
+      "authors": [
+        "Camila Zugarramurdi",
+        "Emilia Fló",
+        "Álvaro Cabana",
+        "Juan Valle Lisboa"
+      ],
+      "doi": null,
+      "url": "https://www.anep.edu.uy/sites/default/files/images/Archivos/publicaciones-direcciones/Politicas-linguisticas/publicaciones/fla/7fla.pdf",
+      "source": "scholar",
+      "type_label": "Capítulo"
+    },
+    {
       "put_code": 60810059,
       "title": "A modular approach to language production: Models and facts",
       "year": 2014,
@@ -518,6 +726,54 @@
       "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-84897115514&partnerID=MN8TOARS"
     },
     {
+      "title": "The representation of polysemous words in semantic and episodic memory",
+      "year": 2013,
+      "month": null,
+      "type": "conference-paper",
+      "venue": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+      "authors": [
+        "Álvaro Cabana",
+        "Camila Zugarramurdi",
+        "Juan Valle-Lisboa"
+      ],
+      "doi": null,
+      "url": "https://mindmodeling.org/cogsci2013/papers/0711/index.html",
+      "source": "scholar",
+      "type_label": "Congreso"
+    },
+    {
+      "title": "On the different types of information stored in the lexicon and their neural bases",
+      "year": 2013,
+      "month": null,
+      "type": "conference-paper",
+      "venue": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+      "authors": [
+        "Camila Zugarramurdi",
+        "Álvaro Cabana",
+        "Juan Valle-Lisboa"
+      ],
+      "doi": null,
+      "url": "https://mindmodeling.org/cogsci2013/papers/0996/index.html",
+      "source": "scholar",
+      "type_label": "Congreso"
+    },
+    {
+      "title": "Encoding word-order and semantic information using modular neural networks",
+      "year": 2011,
+      "month": null,
+      "type": "conference-paper",
+      "venue": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+      "authors": [
+        "Álvaro Cabana",
+        "Juan Valle-Lisboa",
+        "Eduardo Mizraji"
+      ],
+      "doi": null,
+      "url": "https://escholarship.org/uc/item/32m745gw",
+      "source": "scholar",
+      "type_label": "Congreso"
+    },
+    {
       "put_code": 60810062,
       "title": "Detecting order-disorder transitions in discourse: Implications for schizophrenia",
       "year": 2011,
@@ -533,6 +789,37 @@
       ],
       "doi": "10.1016/j.schres.2011.04.026",
       "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-80051781059&partnerID=MN8TOARS"
+    },
+    {
+      "title": "Campo de prueba para la patología psiquiátrica",
+      "year": 2010,
+      "month": 7,
+      "type": "journal-article",
+      "venue": "Uruguay Ciencia",
+      "authors": [
+        "Andrés Pomi",
+        "Juan Carlos Valle-Lisboa",
+        "Eduardo Mizraji",
+        "Álvaro Cabana"
+      ],
+      "doi": null,
+      "url": "https://www.uruguay-ciencia.com/articulos/UC10/PatologiaPsiquiatricaUC10.pdf",
+      "source": "scholar",
+      "type_label": "Artículo"
+    },
+    {
+      "title": "Representación de la estructura del lenguaje escrito mediante grafos y espacios semánticos",
+      "year": 2009,
+      "month": null,
+      "type": "dissertation-thesis",
+      "venue": "Universidad de la República, Facultad de Ciencias, PEDECIBA",
+      "authors": [
+        "Álvaro Cabana"
+      ],
+      "doi": null,
+      "url": "https://hdl.handle.net/20.500.12008/4103",
+      "source": "scholar",
+      "type_label": "Tesis"
     },
     {
       "put_code": 60810056,

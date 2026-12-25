@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,14 +39,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./assets/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a984869448fb007b6d1fd2f09e88206d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-252164ae9df583813f86677e906a6e89.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,19 +84,18 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="custom.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Álvaro Cabana</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Buscar"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -150,6 +153,7 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Buscar"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -159,7 +163,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -180,48 +184,187 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Charlas, conferencias y presentaciones.</p>
-<!--
-  Imagen: siempre con ![](...) al inicio del bloque
-  (así Quarto copia el archivo; no uses url() en CSS).
-
-  Miniatura (default): ::: {.charla-card}
-  Fondo:              ::: {.charla-card .charla-card-bg}
--->
+<p>Charlas, conferencias y presentaciones. Varias quedaron registradas en la web de <a href="https://cicada.uy">CICADA</a>.</p>
 <div class="charlas-grid">
 <div class="charla-card">
-<p><img src="assets/SWOW_Tag_High.png" class="img-fluid" alt="Gráfico del Small World of Words"></p>
-<section id="título-de-la-charla" class="level3">
-<h3 class="anchored" data-anchor-id="título-de-la-charla">Título de la charla</h3>
+<p><img src="assets/charlas/economia-2026.jpg" class="img-fluid" alt="Panel sobre formación universitaria en Economía, con Álvaro Cabana"></p>
+<section id="formación-universitaria-en-economía" class="level3">
+<h3 class="anchored" data-anchor-id="formación-universitaria-en-economía">Formación universitaria en Economía</h3>
 <div class="charla-meta">
-<p>2024 · Congreso / evento · Montevideo</p>
+<p>2026 · Encuentro del Departamento de Economía · FCEA, Udelar</p>
 </div>
-<p>Una línea breve sobre de qué se trató.</p>
+<p>Panel sobre qué debería priorizar la formación universitaria en Economía, y qué conocimientos y metodologías hacen falta para eso.</p>
 <div class="charla-links">
-<p><a href="#" target="_blank">Slides</a> · <a href="#" target="_blank">Video</a></p>
+<p><a href="https://cicada.uy/cabana-en-encuentro-de-ciencias-economicas/" target="_blank">CICADA</a></p>
 </div>
 </section>
 </div>
-<div class="charla-card charla-card-bg">
-<p><img src="assets/chenorma.png" class="img-fluid" alt="Chenorma"></p>
-<section id="charla-con-imagen-de-fondo" class="level3">
-<h3 class="anchored" data-anchor-id="charla-con-imagen-de-fondo">Charla con imagen de fondo</h3>
+<div class="charla-card">
+<p><img src="assets/charlas/flores-2026.jpg" class="img-fluid" alt="Pantalla con el título de la charla Yo, computadora, tú humano"></p>
+<section id="yo-computadora-tú-humano" class="level3">
+<h3 class="anchored" data-anchor-id="yo-computadora-tú-humano">Yo, computadora, tú humano</h3>
 <div class="charla-meta">
-<p>2023 · Seminario · Udelar</p>
+<p>2026 · Ciclo Inspiran · Casa de la Cultura, Trinidad, Flores</p>
 </div>
-<p>El texto va sobre un degradé oscuro para que se lea bien.</p>
+<p>Qué dicen la inteligencia artificial y las neurociencias sobre cómo funciona la mente y el cerebro.</p>
 <div class="charla-links">
-<p><a href="#" target="_blank">PDF</a></p>
+<p><a href="https://cicada.uy/charla-yo-computadora-tu-humano/" target="_blank">CICADA</a></p>
 </div>
 </section>
 </div>
-<section id="sin-imagen" class="level3 charla-card">
-<h3 class="anchored" data-anchor-id="sin-imagen">Sin imagen</h3>
+<div class="charla-card">
+<p><img src="assets/charlas/cogsci-2026.jpg" class="img-fluid" alt="Álvaro Cabana presentando en el congreso de la Cognitive Science Society"></p>
+<section id="cuantificar-la-ambigüedad-léxica" class="level3">
+<h3 class="anchored" data-anchor-id="cuantificar-la-ambigüedad-léxica">Cuantificar la ambigüedad léxica</h3>
 <div class="charla-meta">
-<p>2022 · Workshop</p>
+<p>2026 · Cognitive Science Society · Río de Janeiro</p>
 </div>
-<p>También se puede dejar la tarjeta solo con texto.</p>
+<p>Workshop sobre cómo medir la ambigüedad de las palabras a partir de datos masivos de asociación libre.</p>
+<div class="charla-links">
+<p><a href="https://cicada.uy/cabana-en-cognitive/" target="_blank">CICADA</a></p>
+</div>
 </section>
+</div>
+<div class="charla-card">
+<p><img src="assets/charlas/profuturo-2026.jpg" class="img-fluid" alt="Afiche del encuentro de ProFuturo con Álvaro Cabana"></p>
+<section id="inteligencia-artificial-aplicada-a-la-educación-aventuras-de-un-docente-curioso" class="level3">
+<h3 class="anchored" data-anchor-id="inteligencia-artificial-aplicada-a-la-educación-aventuras-de-un-docente-curioso">Inteligencia artificial aplicada a la educación: aventuras de un docente curioso</h3>
+<div class="charla-meta">
+<p>2026 · ProFuturo, Fundación Telefónica y Gurises Unidos</p>
+</div>
+<p>Desarrollos recientes de IA generativa, con énfasis en modelos de lenguaje, y la experiencia de un docente que intenta convivir con esas tecnologías.</p>
+<div class="charla-links">
+<p><a href="https://es.linkedin.com/posts/profuturo-uruguay_sumate-al-encuentro-con-alvaro-cabana-doctor-activity-7473404363814846464-VE02" target="_blank">Anuncio</a></p>
+</div>
+</section>
+</div>
+<div class="charla-card">
+<p><img src="assets/charlas/escribelab-2026.jpg" class="img-fluid" alt="Álvaro Cabana hablando en la apertura de EscribeLab, con la diapositiva Esta charla es obsoleta"></p>
+<section id="esta-charla-es-obsoleta" class="level3">
+<h3 class="anchored" data-anchor-id="esta-charla-es-obsoleta">Esta charla es obsoleta</h3>
+<div class="charla-meta">
+<p>2026 · Conferencia inicial de EscribeLab · Ceibal</p>
+</div>
+<p>Charla para profesores de español sobre una herramienta de IA que acompaña la escritura en educación media, sin escribir por los estudiantes.</p>
+<div class="charla-links">
+<p><a href="https://cicada.uy/cicada-en-apertura-de-escribelab/" target="_blank">CICADA</a></p>
+</div>
+</section>
+</div>
+<div class="charla-card">
+<p><img src="assets/charlas/ia-psico-2025.jpg" class="charla-slide img-fluid" alt="Diapositiva de la charla en la Facultad de Psicología"></p>
+<section id="por-qué-hablamos-de-inteligencia-artificial" class="level3">
+<h3 class="anchored" data-anchor-id="por-qué-hablamos-de-inteligencia-artificial">¿Por qué hablamos de inteligencia artificial?</h3>
+<div class="charla-meta">
+<p>2025 · La investigación hoy · Facultad de Psicología</p>
+</div>
+<p>Fundamentos de la IA generativa, cómo funcionan los modelos de lenguaje y el proyecto Small World of Words.</p>
+<div class="charla-links">
+<p><a href="https://psico.edu.uy/eventos/ciclo-de-encuentros-la-investigacion-hoy-aportes-y-desafios" target="_blank">Facultad de Psicología</a> · <a href="https://www.youtube.com/watch?v=RvhwAL2lLMU" target="_blank">Video</a></p>
+</div>
+</section>
+</div>
+<div class="charla-card">
+<p><img src="assets/charlas/eliza-2025.png" class="charla-slide img-fluid" alt="Portada de la charla ChatGPT y la promesa de Eliza"></p>
+<section id="chatgpt-y-la-promesa-de-eliza" class="level3">
+<h3 class="anchored" data-anchor-id="chatgpt-y-la-promesa-de-eliza">ChatGPT y la promesa de Eliza</h3>
+<div class="charla-meta">
+<p>2025 · XXXIV Jornadas Académicas de Psiquiatría · Hospital de Clínicas</p>
+</div>
+<p>De Eliza a ChatGPT: qué prometen estas máquinas cuando se las usa como interlocutor, y qué no pueden hacer.</p>
+</section>
+</div>
+<div class="charla-card">
+<p><img src="assets/charlas/lanet-2025.jpg" class="img-fluid" alt="Ilustración de una red de significados"></p>
+<section id="redes-de-significado-entre-palabras" class="level3">
+<h3 class="anchored" data-anchor-id="redes-de-significado-entre-palabras">Redes de significado entre palabras</h3>
+<div class="charla-meta">
+<p>2025 · LANET · Punta del Este</p>
+</div>
+<p>Presentación oral sobre cómo construir redes de significado a partir de asociaciones entre palabras.</p>
+<div class="charla-links">
+<p><a href="https://cicada.uy/integrantes-de-cicada-en-lanet/" target="_blank">CICADA</a></p>
+</div>
+</section>
+</div>
+<div class="charla-card">
+<p><img src="assets/charlas/feria-sanjose-2024.jpg" class="charla-slide img-fluid" alt="Logo de la 17.ª Feria Internacional de Promoción de la Lectura y el Libro de San José"></p>
+<section id="cosas-que-piensan-humanos-y-máquinas-mirándose-mutuamente" class="level3">
+<h3 class="anchored" data-anchor-id="cosas-que-piensan-humanos-y-máquinas-mirándose-mutuamente">Cosas que piensan humanos y máquinas mirándose mutuamente</h3>
+<div class="charla-meta">
+<p>2024 · Feria del Libro · Teatro Macció, San José</p>
+</div>
+<p>Conversación con Pablo Casacuberta, en el ciclo Del presente al infinito.</p>
+<div class="charla-links">
+<p><a href="https://sanjoseahora.com.uy/2024/09/06/academicos-y-especialistas-participaran-del-ciclo-del-presente-al-infinito-en-la-17%e1%b5%83-feria-del-libro/" target="_blank">San José Ahora</a></p>
+</div>
+</section>
+</div>
+<div class="charla-card">
+<p><img src="assets/charlas/cogsci-2024-poster.jpg" class="charla-slide img-fluid" alt="Póster sobre embeddings derivados de asociación libre"></p>
+<section id="embeddings-de-asociación-libre" class="level3">
+<h3 class="anchored" data-anchor-id="embeddings-de-asociación-libre">Embeddings de asociación libre</h3>
+<div class="charla-meta">
+<p>2024 · Cognitive Science Society · Países Bajos</p>
+</div>
+<p>Evaluación de word embeddings derivados de asociación libre en tareas de analogías semánticas.</p>
+<div class="charla-links">
+<p><a href="https://cicada.uy/presentacion-en-cognitive-science-society/" target="_blank">CICADA</a></p>
+</div>
+</section>
+</div>
+<div class="charla-card">
+<p><img src="assets/charlas/camelidos-2023.png" class="charla-slide img-fluid" alt="Portada de la charla ChatGPT y camélidos andinos"></p>
+<section id="chatgpt-y-camélidos-andinos" class="level3">
+<h3 class="anchored" data-anchor-id="chatgpt-y-camélidos-andinos">ChatGPT y camélidos andinos</h3>
+<div class="charla-meta">
+<p>2023 · Congreso Uruguayo de Educación en STEAM · Ceibal</p>
+</div>
+<p>Charla sobre ChatGPT en educación: qué hace un modelo de lenguaje y qué conviene no pedirle.</p>
+<div class="charla-links">
+<p><a href="https://cicada.uy/educacion-steam/" target="_blank">CICADA</a></p>
+</div>
+</section>
+</div>
+<div class="charla-card">
+<p><img src="assets/charlas/ia-anep-2023.jpg" class="charla-slide img-fluid" alt="Afiche del ciclo Inteligencia artificial y educación"></p>
+<section id="de-qué-hablamos-cuando-hablamos-de-ia" class="level3">
+<h3 class="anchored" data-anchor-id="de-qué-hablamos-cuando-hablamos-de-ia">¿De qué hablamos cuando hablamos de IA?</h3>
+<div class="charla-meta">
+<p>2023 · Inteligencia artificial y educación · ANEP y CICADA</p>
+</div>
+<p>Con Guillermo Moncecchi: definiciones posibles de inteligencia artificial, su historia reciente y su impacto, pensado para docentes.</p>
+<div class="charla-links">
+<p><a href="https://cicada.uy/a/" target="_blank">CICADA</a> · <a href="https://www.youtube.com/watch?v=4ekrh-UeR9A" target="_blank">Video</a></p>
+</div>
+</section>
+</div>
+<div class="charla-card">
+<p><img src="assets/charlas/swow-webinar-2023.jpg" class="charla-slide img-fluid" alt="Portada de la charla sobre representaciones del significado"></p>
+<section id="representaciones-del-significado" class="level3">
+<h3 class="anchored" data-anchor-id="representaciones-del-significado">Representaciones del significado</h3>
+<div class="charla-meta">
+<p>2023 · Webinar Cognición Semántica · Facultad de Ingeniería</p>
+</div>
+<p>Cómo obtener representaciones vectoriales del significado a partir de normas de asociación libre, en particular las de SWOW rioplatense.</p>
+<div class="charla-links">
+<p><a href="https://www.fing.edu.uy/es/node/48698" target="_blank">Programa</a> · <a href="https://drive.google.com/file/d/1H2NIoYHM5aoZ5dNDnm88cX3umn5LtMQQ/view" target="_blank">Video</a></p>
+</div>
+</section>
+</div>
+<div class="charla-card">
+<p><img src="assets/charlas/lenguaje-2021.jpg" class="charla-slide img-fluid" alt="Diapositiva del seminario sobre la línea de lenguaje de CICADA"></p>
+<section id="la-línea-de-lenguaje-de-cicada" class="level3">
+<h3 class="anchored" data-anchor-id="la-línea-de-lenguaje-de-cicada">La línea de lenguaje de CICADA</h3>
+<div class="charla-meta">
+<p>2021 · Seminario CICADA · con Aiala Rosá</p>
+</div>
+<p>Antecedentes y proyecciones del trabajo en procesamiento de lenguaje natural y en neurociencia cognitiva y computacional del lenguaje.</p>
+<div class="charla-links">
+<p><a href="https://cicada.uy/de-donde-venimos-y-hacia-donde-vamos-en-la-linea-de-lenguaje-de-cicada/" target="_blank">CICADA</a> · <a href="https://www.youtube.com/watch?v=-vae2JsjbZs" target="_blank">Video</a></p>
+</div>
+</section>
+</div>
 </div>
 
 
@@ -301,11 +444,30 @@ ul.task-list li input[type="checkbox"] {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/alvarocabana\.uy");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -319,8 +481,70 @@ ul.task-list li input[type="checkbox"] {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -334,6 +558,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -496,44 +721,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -631,6 +866,9 @@ ul.task-list li input[type="checkbox"] {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

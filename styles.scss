@@ -417,7 +417,7 @@ main.content {
   > p:first-child img {
     display: block;
     width: 100%;
-    height: 140px;
+    height: 180px;
     object-fit: cover;
     object-position: center;
   }
@@ -429,7 +429,7 @@ main.content {
     img {
       display: block;
       width: 100%;
-      height: 140px;
+      height: 180px;
       object-fit: cover;
     }
 
@@ -441,6 +441,15 @@ main.content {
 
 .charla-card img.cuanti-card-image {
   object-position: center top;
+}
+
+.charla-card img.charla-slide {
+  object-fit: contain;
+  background: #f4f7f9;
+}
+
+.charla-card h3 {
+  overflow-wrap: anywhere;
 }
 
 // Fondo: misma ![](...) al inicio, estirada detrás del texto
